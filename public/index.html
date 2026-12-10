@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilal Enterprises · Petromin Engine Oil</title>
+<meta name="description" content="Bilal Enterprises supplies genuine Petromin diesel engine oils, gear oil and coolant to workshops, parts shops and fleets at competitive prices.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, practical, industrial; the distributor's own brand, as clean as its logo.
+   IDEA: real footage carries the page: oil pouring into an engine, then golden oil close-up behind each quality.
+   PICTURE: full-bleed slow-motion pour in the hero; a white-ground oil macro behind giant red quality words.
+   COLOUR and TYPE: the logo's white ground, Bilal red #c4251d, orange dots #e67817, near-black #1f1a17; Barlow Condensed + Barlow.
+   LAYOUT: sticky video stages that the copy scrolls over; grades and dealer form on white; dark footer. */
+:root{color-scheme:light;--bg:#fff;--ink:#1f1a17;--soft:#5d5650;--red:#c4251d;--red2:#a51d16;--or:#e67817;--line:rgba(31,26,23,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:20px;align-items:center;justify-content:space-between;padding:10px max(4vw,16px);background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:3px solid var(--red)}
+.logo{display:block;height:56px;width:auto}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--red)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:6px;border:0;background:var(--red);color:#fff;font:700 17px Barlow,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s ease-out,transform .2s ease-out;box-shadow:0 6px 16px rgba(196,37,29,.3)}
+.btn:hover{background:var(--red2);color:#fff;transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:2px solid #fff;box-shadow:none}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1.02;text-wrap:balance;margin:0 0 16px}
+h1{font-size:clamp(34px,min(6vw,8.2vh),78px)}
+h2{font-size:clamp(34px,3.8vw,50px)}
+h3{font-size:22px;margin:0 0 2px;font-weight:700}
+p{margin:0 0 14px;color:var(--soft);font-size:17px}
+.kick{display:flex;align-items:flex-end;gap:6px;color:var(--red);font-weight:700;font-size:16px;margin-bottom:12px}
+.kick i{display:block;border-radius:50%;background:var(--or)}
+.kick i:nth-child(1){width:6px;height:6px}.kick i:nth-child(2){width:9px;height:9px}.kick i:nth-child(3){width:12px;height:12px;margin-right:6px}
+
+/* hero: sticky real pour */
+.hero{position:relative;height:190vh;background:#111}
+.stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.stick video,.stick img.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#pourv{transform-origin:62% 40%;will-change:transform}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,9,7,.86) 0%,rgba(12,9,7,.55) 38%,rgba(12,9,7,0) 70%),linear-gradient(0deg,rgba(12,9,7,.55),rgba(12,9,7,0) 35%)}
+.hero-copy{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(36px,9vh,140px);max-width:min(760px,62vw);max-height:calc(100% - 110px);color:#fff;will-change:transform,opacity}
+.hero-copy .kick{color:#fff}
+.hero-copy p{color:rgba(255,255,255,.88);font-size:clamp(16px,2.4vh,19px);max-width:540px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:24px}
+.credit{position:absolute;right:max(4vw,16px);bottom:18px;color:rgba(255,255,255,.6);font-size:12px}
+.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#fff;opacity:.8;animation:bob 1.6s ease-in-out infinite}
+@media(max-height:720px){.cue{display:none}.hero-copy .row{margin-top:14px}}
+@keyframes bob{50%{transform:translate(-50%,5px)}}
+
+/* qualities: sticky white-ground oil macro behind giant words */
+.qual{position:relative;background:#0c0907}
+.qual .stick{z-index:0}
+#drainv{object-position:62% 50%}
+.wash{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 55%,rgba(12,9,7,0) 45%,rgba(12,9,7,.4) 100%),linear-gradient(180deg,rgba(12,9,7,.4) 0%,rgba(12,9,7,0) 18%,rgba(12,9,7,0) 90%,#fff 100%)}
+#bw{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+#bw span{grid-area:1/1;font:900 clamp(110px,21vw,340px)/.85 "Barlow Condensed",sans-serif;letter-spacing:-.01em;color:rgba(230,120,23,.06);-webkit-text-stroke:2px rgba(230,120,23,.75);opacity:0;transform:translateY(40px) scale(.97);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1);white-space:nowrap;margin-top:-28vh}
+#bw span.on{opacity:1;transform:none}
+.qlist{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh}
+.q{min-height:110vh;display:flex;align-items:center;padding:110px max(5vw,16px) 80px}
+.q:nth-child(even){justify-content:flex-end}
+.card{max-width:440px;background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-radius:12px;padding:26px 28px;border:1px solid var(--line);border-top:4px solid var(--red);box-shadow:0 14px 40px rgba(31,26,23,.12)}
+.card p:last-child{margin-bottom:0}
+
+/* white sections */
+.band{position:relative;padding:clamp(70px,9vw,120px) max(5vw,16px);overflow:hidden}
+.arc{position:absolute;right:-8vw;top:20px;width:min(70vw,900px);pointer-events:none}
+.wrap{position:relative;max-width:1180px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.grade{padding:20px;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(31,26,23,.05)}
+.grade p{margin:6px 0 0;font-size:15px}
+.tag{display:inline-block;font:700 13px Barlow,sans-serif;color:#fff;background:var(--or);border-radius:4px;padding:2px 8px;margin-top:8px}
+.tag.m{background:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags .tag{margin:0}
+.gh{display:flex;align-items:center;gap:10px;margin:40px 0 0;font-size:26px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+.gh small{font:700 13px Barlow,sans-serif;color:#fff;background:var(--red);border-radius:20px;padding:2px 9px}
+#grades .grid{margin-top:18px}
+#grades .lead{max-width:640px;font-size:18px}
+.note{font-size:13px;color:#7a726b}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.media{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:#111}
+.media video{width:100%;height:100%;object-fit:cover;display:block}
+form{display:grid;gap:14px;margin-top:18px}
+.f2{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+label.fl{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Barlow,sans-serif;padding:12px 14px;border:1.5px solid #d5ccc4;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical}
+.err{color:var(--red);font-size:14px}
+#msg{color:#1d7a3a;font-weight:600;margin:4px 0 0}
+footer{background:#fff;border-top:4px solid var(--red);padding:44px max(5vw,16px) 56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px;font-size:15px;color:var(--soft)}
+footer h3{color:var(--ink);font-size:20px;margin-bottom:8px}
+footer a{color:var(--red);font-weight:600}
+footer a:hover{color:var(--red2)}
+footer .chip{display:inline-block}
+footer .note{color:#7a726b}
+
+/* trust strip + why choose us */
+.trust{background:var(--red);color:#fff;padding:22px max(5vw,16px)}
+.trust-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 32px}
+.trust-in>div{display:flex;gap:14px;align-items:flex-start}
+.trust svg{flex:none;color:#fff;margin-top:2px}
+.trust b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;letter-spacing:.01em;margin-bottom:2px}
+.trust span{font-size:15px;color:rgba(255,255,255,.9)}
+.why .lead{max-width:640px;font-size:18px}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:30px}
+.why-grid article{padding:26px;border:1px solid var(--line);border-radius:12px;background:#fff;transition:transform .2s ease-out,box-shadow .2s ease-out}
+.why-grid article:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(31,26,23,.1)}
+.why-grid svg{color:var(--red);background:rgba(230,120,23,.12);border-radius:10px;padding:10px;width:48px;height:48px;margin-bottom:14px}
+.why-grid h3{margin-bottom:6px}
+.why-grid p{font-size:16px;margin:0}
+@media(max-width:860px){nav ul li:not(:last-child){display:none}}
+@media(max-width:760px){
+  .logo{height:42px}
+  .shade{background:linear-gradient(0deg,rgba(12,9,7,.9) 0%,rgba(12,9,7,.6) 45%,rgba(12,9,7,.1) 75%)}
+  .hero-copy p{font-size:17px}
+  .hero .stick{background:#0c0907}
+  #pourv{height:62%;transform-origin:50% 60%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  .hero-copy{bottom:64px}
+  #bw span{font-size:26vw;margin-top:-40vh}
+  .q,.q:nth-child(even){justify-content:stretch;align-items:flex-end;min-height:120vh}
+  .card{max-width:none}
+  .arc{width:130vw;right:-40vw}
+}
+@media(prefers-reduced-motion:reduce){.cue{animation:none}#bw span{transition:opacity .3s}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#top" aria-label="Bilal Enterprises, home"><img class="logo" src="assets/logo.png" alt="Bilal Enterprises Distribution Network" width="336" height="128"></a>
+  <ul>
+    <li><a href="#why">Why choose us</a></li>
+    <li><a href="#qualities">Why it matters</a></li>
+    <li><a href="#grades">Products</a></li>
+    <li><a href="#contact">Supply</a></li>
+    <li><a class="btn" href="#contact">Get prices</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="stick">
+    <video id="pourv" src="media/pour.mp4" poster="media/pour.jpg" autoplay muted loop playsinline preload="auto" aria-label="Amber engine oil pouring from a bottle into an engine's filler"></video>
+    <div class="shade"></div>
+    <div class="hero-copy" id="hc">
+      <div class="kick"><i></i><i></i><i></i>Genuine products · Competitive pricing</div>
+      <h1>Petromin engine oil, delivered to your workshop shelf</h1>
+      <p>Bilal Enterprises supplies genuine Petromin lubricants from Saudi Arabia to workshops, parts shops and fleets, at competitive prices and on schedule.</p>
+      <div class="row">
+        <a class="btn" href="#contact">Request prices</a>
+        <a class="btn ghost" href="#grades">See our products</a>
+      </div>
+    </div>
+    <svg class="cue" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    <span class="credit">Footage: Mixkit</span>
+  </div>
+</header>
+
+<section class="trust" aria-label="Our promise">
+  <div class="trust-in">
+    <div><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Genuine products</b>Sealed Petromin stock, never refilled or repacked</span></div>
+    <div><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span><b>Competitive pricing</b>Fair trade prices that leave room for your margin</span></div>
+    <div><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>On-time delivery</b>Your order on your shelf on the day we promise</span></div>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="wrap">
+    <div class="kick"><i></i><i></i><i></i>Why choose us</div>
+    <h2>Why workshops buy their oil from Bilal Enterprises</h2>
+    <p class="lead">Engine oil is only worth what is in the bottle. We keep the chain short and honest, from the Petromin source to your counter.</p>
+    <div class="why-grid">
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Genuine Petromin products</h3><p>Every can comes sealed through the Petromin supply chain. No grey-market stock, no refills, no look-alike packs.</p></article>
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><h3>Competitive pricing</h3><p>Trade prices for workshops, parts shops and fleets, so you can sell genuine oil and still earn a healthy margin.</p></article>
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg><h3>Stock you can count on</h3><p>We keep the popular diesel grades on hand, plus gear oil and coolant, so you are not turning customers away.</p></article>
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><h3>Reliable delivery</h3><p>Regular delivery days to your area. Order what you need and get it when we say you will.</p></article>
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><h3>Help choosing the right grade</h3><p>Not sure which oil a vehicle needs? Ask us and we will match the grade to the maker's specification.</p></article>
+      <article><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3 3 2 4-4 3 3-6 6-3-2-3 3z"/><path d="M2 13l5 5M22 13l-4 4"/></svg><h3>A partner, not just a supplier</h3><p>We grow when you grow: honest advice, quick answers on the phone, and a relationship that lasts.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="qual" id="qualities" aria-label="What a good engine oil does">
+  <div class="stick" aria-hidden="true">
+    <video id="drainv" src="media/drain.mp4" poster="media/drain.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <div class="wash"></div>
+    <div id="bw">
+      <span data-w="protect">PROTECT</span>
+      <span data-w="heat">HEAT</span>
+      <span data-w="clean">CLEAN</span>
+      <span data-w="start">START</span>
+    </div>
+  </div>
+  <div class="qlist">
+    <article class="q" data-w="protect"><div class="card">
+      <div class="kick"><i></i><i></i><i></i>Wear protection</div>
+      <h2>A film that keeps metal off metal</h2>
+      <p>Between piston rings and cylinder walls, cam lobes and lifters, crankshaft and bearings, the oil film is all that stops parts grinding together. Anti-wear additives bond to the surfaces and take the load when the film is squeezed thin.</p>
+    </div></article>
+    <article class="q" data-w="heat"><div class="card">
+      <div class="kick"><i></i><i></i><i></i>Thermal stability</div>
+      <h2>Holds its grade when the engine runs hot</h2>
+      <p>Summer traffic, desert highways and turbochargers push oil temperatures up. A well-formulated oil resists thinning and oxidation, so it keeps its viscosity and does not cook into varnish between changes.</p>
+    </div></article>
+    <article class="q" data-w="clean"><div class="card">
+      <div class="kick"><i></i><i></i><i></i>Deposit control</div>
+      <h2>Carries dirt out at every drain</h2>
+      <p>Detergent and dispersant additives keep soot, sludge and combustion by-products suspended in the oil instead of baked onto pistons and valves. They leave the engine with the old oil at the next change.</p>
+    </div></article>
+    <article class="q" data-w="start"><div class="card">
+      <div class="kick"><i></i><i></i><i></i>Cold-start flow</div>
+      <h2>Reaches the top of the engine fast</h2>
+      <p>Most engine wear happens in the first seconds after start-up, before oil has reached the valvetrain. The first number in a grade (the "W" figure) shows how freely it flows cold: the lower it is, the faster it gets there.</p>
+    </div></article>
+  </div>
+</section>
+
+<section class="band" id="grades">
+  <svg class="arc" viewBox="0 0 900 420" aria-hidden="true"><path d="M40 400 Q 430 40 860 300" fill="none" stroke="#c4251d" stroke-opacity=".1" stroke-width="26" stroke-linecap="round"/><g fill="#e67817" fill-opacity=".16"><circle cx="150" cy="250" r="9"/><circle cx="240" cy="170" r="12"/><circle cx="340" cy="112" r="15"/><circle cx="450" cy="80" r="18"/><circle cx="565" cy="78" r="21"/><circle cx="680" cy="108" r="24"/><circle cx="790" cy="165" r="27"/></g></svg>
+  <div class="wrap">
+    <div class="kick"><i></i><i></i><i></i>Products we stock</div>
+    <h2>The Petromin range for fleets and workshops</h2>
+    <p class="lead">Genuine Petromin diesel engine oils for trucks and fleets, plus gear oil and coolant. Ask us for prices and pack sizes.</p>
+    <h3 class="gh">Diesel and fleet engine oils <small>7</small></h3>
+    <div class="grid">
+        <div class="grade"><h3>Fleet Master LD 15W40 CH-4</h3><div class="tags"><span class="tag">15W-40</span><span class="tag m">API CH-4</span></div><p>Diesel engine oil for trucks, buses and fleet vehicles.</p></div>
+        <div class="grade"><h3>Fleet Master LD 20W50 CH-4</h3><div class="tags"><span class="tag">20W-50</span><span class="tag m">API CH-4</span></div><p>Diesel engine oil in a heavier grade for hot running and older engines.</p></div>
+        <div class="grade"><h3>Fleet Master Plus 20W50 CI-4</h3><div class="tags"><span class="tag">20W-50</span><span class="tag m">API CI-4</span></div><p>Diesel engine oil to the newer CI-4 standard.</p></div>
+        <div class="grade"><h3>Turbo Master XD 15W40 CI-4</h3><div class="tags"><span class="tag">15W-40</span><span class="tag m">API CI-4</span></div><p>Diesel engine oil for turbocharged heavy-duty engines.</p></div>
+        <div class="grade"><h3>Super Diesel Turbo 20W50 CF-4</h3><div class="tags"><span class="tag">20W-50</span><span class="tag m">API CF-4</span></div><p>Diesel engine oil for turbocharged diesel engines.</p></div>
+        <div class="grade"><h3>Super Diesel Max 20W50 CF-4</h3><div class="tags"><span class="tag">20W-50</span><span class="tag m">API CF-4</span></div><p>Diesel engine oil for everyday heavy-duty work.</p></div>
+        <div class="grade"><h3>Super Diesel M 20W50 CF</h3><div class="tags"><span class="tag">20W-50</span><span class="tag m">API CF</span></div><p>Diesel engine oil for older and naturally aspirated engines.</p></div>
+    </div>
+    <h3 class="gh">Gear oil and coolant <small>2</small></h3>
+    <div class="grid">
+        <div class="grade"><h3>Gear Box Oil 85W-140 GL-5</h3><div class="tags"><span class="tag">85W-140</span><span class="tag m">API GL-5</span></div><p>Heavy gear oil for differentials and gearboxes that call for GL-5.</p></div>
+        <div class="grade"><h3>Petrocool</h3><div class="tags"><span class="tag">Coolant</span></div><p>Radiator coolant to keep the engine at the right temperature.</p></div>
+    </div>
+    <p class="note" style="margin-top:20px">Always follow the vehicle maker's recommended grade and specification. Confirm pack sizes and approvals against your Petromin price list.</p>
+  </div>
+</section>
+
+<section class="band" id="contact" style="background:#faf7f4;border-top:1px solid var(--line)">
+  <div class="wrap two">
+    <div class="media"><video src="media/pour.mp4" poster="media/pour.jpg" autoplay muted loop playsinline preload="none" aria-label="Oil pouring into an engine"></video></div>
+    <div>
+      <div class="kick"><i></i><i></i><i></i>Supply</div>
+      <h2>Become our trusted customer</h2>
+      <p>Workshops, parts shops and fleet operators: tell us what you need and we will call back with competitive prices on genuine Petromin oil, and your delivery day.</p>
+      <form id="f" novalidate>
+        <div class="f2">
+          <label class="fl">Your name<input id="nm" autocomplete="name" required><span class="err" id="e-nm"></span></label>
+          <label class="fl">Phone<input id="ph" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="e-ph"></span></label>
+        </div>
+        <div class="f2">
+          <label class="fl">Business name<input id="sh" autocomplete="organization"></label>
+          <label class="fl">You are a<select id="ty"><option>Workshop</option><option>Parts shop</option><option>Fleet operator</option><option>Other</option></select></label>
+        </div>
+        <label class="fl">Grades and quantities (optional)<textarea id="nd"></textarea></label>
+        <input id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <button class="btn" type="submit">Send request</button>
+        <p id="msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div><span class="chip"><img class="logo" src="assets/logo.png" alt="Bilal Enterprises Distribution Network" width="336" height="128" style="height:56px"></span><p class="note" style="margin-top:12px">Video footage from Mixkit (Mixkit Stock Video Free License).</p></div>
+  <div><h3>Contact</h3>Phone: <em>add your number</em><br>Email: <a href="mailto:bemain45@gmail.com">bemain45@gmail.com</a><br>Warehouse: <em>add your address</em></div>
+  <div><h3>On this page</h3><a href="#why">Why choose us</a><br><a href="#qualities">Why it matters</a><br><a href="#grades">Products</a><br><a href="#contact">Become our customer</a></div>
+</footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pv=document.getElementById('pourv'),bv=document.getElementById('drainv'),hc=document.getElementById('hc'),hero=document.querySelector('.hero');
+/* slow-motion feel for real footage */
+const slow=()=>{pv.playbackRate=.7;bv.playbackRate=.8};pv.addEventListener('loadedmetadata',slow);bv.addEventListener('loadedmetadata',slow);slow();
+if(reduce){pv.removeAttribute('autoplay');bv.removeAttribute('autoplay');pv.pause();bv.pause()}
+
+/* hero: push in on the pour as you scroll, copy drifts up and fades */
+let ticking=false;
+function onScroll(){ticking=false;
+  const h=hero.offsetHeight-innerHeight,t=Math.min(1,Math.max(0,scrollY/h));
+  if(!reduce)pv.style.transform=`scale(${1+t*.22}) translateY(${t*-2}%)`;
+  hc.style.transform=`translateY(${-t*80}px)`;hc.style.opacity=String(1-Math.max(0,t-.45)*1.8);
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+
+/* pause videos that are off screen */
+const vio=new IntersectionObserver(es=>{for(const e of es){const v=e.target.tagName==='VIDEO'?e.target:e.target.querySelector('video');if(!v||reduce)continue;e.isIntersecting?v.play().catch(()=>{}):v.pause()}},{threshold:.01});
+document.querySelectorAll('.hero,.qual,.media').forEach(el=>vio.observe(el));
+
+/* giant quality words follow the card in view */
+const words=[...document.querySelectorAll('#bw span')];
+const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){const w=en.target.dataset.w;words.forEach(s=>s.classList.toggle('on',s.dataset.w===w))}},{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('.q[data-w]').forEach(s=>io.observe(s));
+words[0].classList.add('on');
+
+/* form */
+const TO='bemain45@gmail.com';
+/* Paste the Google Apps Script web app URL here (ends in /exec) to save each request to the sheet and email it. */
+const SHEET_URL='';
+const f=document.getElementById('f'),msg=document.getElementById('msg');
+f.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+  const chk=(id,test,t)=>{const el=document.getElementById(id),er=document.getElementById('e-'+id),bad=!test(el.value.trim());er.textContent=bad?t:'';el.setAttribute('aria-invalid',bad);if(bad&&ok){el.focus();ok=false}};
+  chk('nm',v=>v.length>1,'Please enter your name.');
+  chk('ph',v=>v.replace(/\D/g,'').length>=7,'Please enter a phone number we can call.');
+  if(!ok){msg.textContent='';return}
+  const v=id=>document.getElementById(id).value.trim(),name=v('nm');
+  const data={name,phone:v('ph'),business:v('sh'),type:v('ty'),needs:v('nd'),website:v('hp')};
+  const body=`New price request from the website\n\nName: ${name}\nPhone: ${data.phone}\nBusiness: ${data.business||'-'}\nType: ${data.type}\nGrades and quantities: ${data.needs||'-'}\n`;
+  const href='mailto:'+TO+'?subject='+encodeURIComponent('Price request from '+name)+'&body='+encodeURIComponent(body);
+  const viaEmail=()=>{
+    const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+    msg.textContent='';msg.append(`Thanks, ${name}. Your email app should open with your request ready to send. Press Send there and our team will call you back. `);
+    const l=document.createElement('a');l.href=href;l.target='_blank';l.textContent='Email app did not open? Click here';msg.append(l);
+  };
+  if(!SHEET_URL){viaEmail();return}
+  const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';msg.textContent='';
+  fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)})
+    .then(()=>{msg.textContent=`Thanks, ${name}. Your request has been sent. Our team will call you back on ${data.phone}.`;f.reset()})
+    .catch(viaEmail)
+    .finally(()=>{btn.disabled=false;btn.textContent='Send request'});
+});
+}
+</script>
+</body>
+</html>
